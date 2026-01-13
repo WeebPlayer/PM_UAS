@@ -1,50 +1,82 @@
-# Welcome to your Expo app 👋
+# XinlaTV 📺
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+XinlaTV is a futuristic, sci-fi themed IPTV application built with **Expo** and **React Native**. It allows users to stream television channels from M3U playlists with a sleek, high-tech interface.
 
-## Get started
+## ✨ Features
 
-1. Install dependencies
+- 🛸 **Cyberpunk UI**: A high-tech, futuristic interface with neon accents and sci-fi aesthetics.
+- 📡 **M3U Playlist Support**: Automatically parses and loads channels from local or remote M3U files.
+- 🎬 **Advanced Video Player**: Built on `expo-video`, featuring landscape locking, HUD auto-hide, and real-time protocol detection (HLS, MP4, MKV).
+- 🔐 **Secure Authentication**: Integration with **Supabase Auth** for user registration and login.
+- 💎 **Subscription System**: Built-in logic for free vs. premium channels with an upgrade path.
+- 📱 **Cross-Platform**: Designed to work seamlessly on Android and iOS.
 
+## 🚀 Tech Stack
+
+- **Framework**: [Expo](https://expo.dev/) (SDK 54)
+- **UI Components**: React Native, [Lucide Icons](https://lucide.dev/), [Expo Vector Icons](https://icons.expo.fyi/)
+- **Navigation**: [Expo Router](https://docs.expo.dev/router/introduction/) (File-based routing)
+- **Database/Auth**: [Supabase](https://supabase.com/)
+- **Styling**: React Native StyleSheet, [Tailwind Merge](https://www.npmjs.com/package/tailwind-merge) (utility support)
+- **State Management**: [Zustand](https://github.com/pmndrs/zustand)
+- **Animations**: [React Native Reanimated](https://docs.swmansion.com/react-native-reanimated/)
+
+## 🛠️ Getting Started
+
+### Prerequisites
+
+- Node.js (Latest LTS)
+- npm or yarn
+- Expo Go app on your mobile device (for testing)
+
+### Installation
+
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/your-username/XinlaTV.git
+   cd XinlaTV
+   ```
+
+2. **Install dependencies**:
    ```bash
    npm install
    ```
 
-2. Start the app
-
-   ```bash
-   npx expo start
+3. **Configure Environment Variables**:
+   Create a `.env` file (or set them in your environment) with your Supabase credentials:
+   ```env
+   EXPO_PUBLIC_SUPABASE_URL=your_supabase_url
+   EXPO_PUBLIC_SUPABASE_ANON_KEY=your_supabase_anon_key
    ```
 
-In the output, you'll find options to open the app in a
+4. **Add your Playlist**:
+   Place your `playlist.m3u` file in the `assets/` directory.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+### Running the App
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
+Start the development server:
 ```bash
-npm run reset-project
+npm start
+```
+Use the Expo Go app to scan the QR code and launch the application.
+
+## 📂 Project Structure
+
+```text
+├── app/               # Expo Router pages (Main, Auth, Player)
+├── assets/            # Static assets (Images, M3U Playlists)
+├── components/        # Reusable Sci-Fi UI components
+├── constants/         # App constants and theme colors
+├── hooks/             # Custom React hooks
+├── lib/               # Third-party library configurations (Supabase)
+├── store/             # Zustand state stores (Auth, Subscription)
+├── utils/             # Helper functions (M3U Parser)
+└── package.json       # Project dependencies and scripts
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📜 License
 
-## Learn more
+This project is private and for educational purposes.
 
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+---
+*Built with ⚡ by the XinlaTV Team.*
